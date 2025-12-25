@@ -1,6 +1,6 @@
-# Hangul Benchmark
+# Hangul Jamo Benchmark
 
-Performance comparison of Korean Hangul libraries.
+Performance comparison of Korean Hangul Jamo libraries.
 
 ## Libraries Compared
 
