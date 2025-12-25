@@ -1,0 +1,26 @@
+[project]
+name = "hangeul-jamo-benchmark"
+version = "0.1.0"
+description = "Performance comparison benchmark for Korean Hangul jamo libraries"
+readme = "README.md"
+authors = [
+    { name = "gembleman", email = "81058727+gembleman@users.noreply.github.com" },
+]
+requires-python = ">=3.13"
+dependencies = [
+    "jamo>=0.4.1",
+    "hangul-jamo>=0.0.12",
+    "tabulate>=0.9.0",
+    "line-profiler>=5.0.0",
+    "hangeul_jamo_py",
+    "hangeul_jamo_rs",
+]
+
+
+[build-system]
+requires = ["uv_build>=0.9.18,<0.10.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+hangeul_jamo_py = { git = "https://github.com/gembleman/hangeul_jamo_py.git" }
+hangeul_jamo_rs = { git = "https://github.com/gembleman/hangeul_jamo_rs.git" }
