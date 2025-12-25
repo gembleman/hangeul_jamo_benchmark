@@ -1,7 +1,7 @@
 """Update README.md with benchmark results."""
 
-import re
 from pathlib import Path
+
 
 def update_readme():
     """Update README.md with benchmark results from benchmark_results.md."""
@@ -37,17 +37,22 @@ def update_readme():
                 updated_readme = f"{before}{start_marker}\n\n{benchmark_content}\n\n{end_marker}{after}"
             else:
                 # Fallback to appending
-                updated_readme = readme_content + f"\n\n{start_marker}\n\n{benchmark_content}\n\n{end_marker}\n"
+                updated_readme = (
+                    readme_content
+                    + f"\n\n{start_marker}\n\n{benchmark_content}\n\n{end_marker}\n"
+                )
         else:
             # Fallback to appending
-            updated_readme = readme_content + f"\n\n{start_marker}\n\n{benchmark_content}\n\n{end_marker}\n"
+            updated_readme = (
+                readme_content
+                + f"\n\n{start_marker}\n\n{benchmark_content}\n\n{end_marker}\n"
+            )
     else:
         # Add benchmark section at the end
         if readme_content and not readme_content.endswith("\n\n"):
             readme_content += "\n\n"
         updated_readme = (
-            readme_content
-            + f"{start_marker}\n\n{benchmark_content}\n\n{end_marker}\n"
+            readme_content + f"{start_marker}\n\n{benchmark_content}\n\n{end_marker}\n"
         )
 
     # Write updated README

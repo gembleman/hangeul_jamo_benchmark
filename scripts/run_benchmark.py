@@ -1,11 +1,10 @@
 """Run benchmarks and output results in markdown format."""
 
 import io
-import sys
-from datetime import datetime, UTC
 from contextlib import redirect_stdout
+from datetime import UTC, datetime
 
-from hangul_benchmark.compare_benchmark import main
+from hangeul_jamo_benchmark.compare_benchmark import main
 
 if __name__ == "__main__":
     # Capture benchmark output
