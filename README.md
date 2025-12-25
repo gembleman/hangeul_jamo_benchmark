@@ -23,7 +23,7 @@ The benchmark results are automatically updated on every push via GitHub Actions
 
 # Benchmark Results
 
-**Last Updated:** 2025-12-25 01:07:59 UTC
+**Last Updated:** 2025-12-25 01:24:24 UTC
 
 ## Performance Comparison
 
@@ -33,7 +33,7 @@ The benchmark results are automatically updated on every push via GitHub Actions
   🏆 Korean Hangul Libraries Performance Comparison
 ================================================================================
 
-Python 3.13.11 (tags/v3.13.11:6278944, Dec  5 2025, 16:26:58) [MSC v.1944 64 bit (AMD64)]
+Python 3.13.11 (main, Dec  9 2025, 19:04:10) [Clang 21.1.4 ]
 
 Libraries:
   • jamo:            0.4.1
@@ -47,13 +47,13 @@ Libraries:
 +-----------------+-------------+---------------+
 | Library         | Time        | Ops/Sec       |
 +=================+=============+===============+
-| jamo            | 0.001612 ms | 620.45K ops/s |
+| jamo            | 0.001241 ms | 805.90K ops/s |
 +-----------------+-------------+---------------+
-| hangul-jamo     | 0.800 µs    | 1.25M ops/s   |
+| hangul-jamo     | 0.576 µs    | 1.74M ops/s   |
 +-----------------+-------------+---------------+
-| hangeul_jamo_py | 0.441 µs    | 2.27M ops/s   |
+| hangeul_jamo_py | 0.372 µs    | 2.69M ops/s   |
 +-----------------+-------------+---------------+
-| hangeul_jamo_rs | 0.270 µs    | 3.70M ops/s   |
+| hangeul_jamo_rs | 0.157 µs    | 6.37M ops/s   |
 +-----------------+-------------+---------------+
 
 ================================================================================
@@ -62,13 +62,13 @@ Libraries:
 +-----------------+-------------+---------------+
 | Library         | Time        | Ops/Sec       |
 +=================+=============+===============+
-| jamo            | 0.004448 ms | 224.81K ops/s |
+| jamo            | 0.003185 ms | 314.02K ops/s |
 +-----------------+-------------+---------------+
-| hangul-jamo     | 0.003386 ms | 295.33K ops/s |
+| hangul-jamo     | 0.002401 ms | 416.51K ops/s |
 +-----------------+-------------+---------------+
-| hangeul_jamo_py | 0.943 µs    | 1.06M ops/s   |
+| hangeul_jamo_py | 0.695 µs    | 1.44M ops/s   |
 +-----------------+-------------+---------------+
-| hangeul_jamo_rs | 0.321 µs    | 3.11M ops/s   |
+| hangeul_jamo_rs | 0.218 µs    | 4.59M ops/s   |
 +-----------------+-------------+---------------+
 
 ================================================================================
@@ -77,13 +77,13 @@ Libraries:
 +-----------------+-------------+---------------+
 | Library         | Time        | Ops/Sec       |
 +=================+=============+===============+
-| jamo            | 0.041900 ms | 23.87K ops/s  |
+| jamo            | 0.026220 ms | 38.14K ops/s  |
 +-----------------+-------------+---------------+
-| hangul-jamo     | 0.032229 ms | 31.03K ops/s  |
+| hangul-jamo     | 0.022633 ms | 44.18K ops/s  |
 +-----------------+-------------+---------------+
-| hangeul_jamo_py | 0.007058 ms | 141.69K ops/s |
+| hangeul_jamo_py | 0.005005 ms | 199.79K ops/s |
 +-----------------+-------------+---------------+
-| hangeul_jamo_rs | 0.962 µs    | 1.04M ops/s   |
+| hangeul_jamo_rs | 0.845 µs    | 1.18M ops/s   |
 +-----------------+-------------+---------------+
 
 ================================================================================
@@ -92,13 +92,13 @@ Libraries:
 +-----------------+-------------+--------------+
 | Library         | Time        | Ops/Sec      |
 +=================+=============+==============+
-| jamo            | 0.723422 ms | 1.38K ops/s  |
+| jamo            | 0.532312 ms | 1.88K ops/s  |
 +-----------------+-------------+--------------+
-| hangul-jamo     | 1.0592 ms   | 944 ops/s    |
+| hangul-jamo     | 0.475014 ms | 2.11K ops/s  |
 +-----------------+-------------+--------------+
-| hangeul_jamo_py | 0.112666 ms | 8.88K ops/s  |
+| hangeul_jamo_py | 0.078166 ms | 12.79K ops/s |
 +-----------------+-------------+--------------+
-| hangeul_jamo_rs | 0.013183 ms | 75.86K ops/s |
+| hangeul_jamo_rs | 0.014418 ms | 69.36K ops/s |
 +-----------------+-------------+--------------+
 
 ================================================================================
@@ -107,13 +107,13 @@ Libraries:
 +-----------------+-------------+---------------+
 | Library         | Time        | Ops/Sec       |
 +=================+=============+===============+
-| jamo            | 0.008882 ms | 112.58K ops/s |
+| jamo            | 0.008462 ms | 118.17K ops/s |
 +-----------------+-------------+---------------+
-| hangul-jamo     | 0.264 µs    | 3.79M ops/s   |
+| hangul-jamo     | 0.217 µs    | 4.61M ops/s   |
 +-----------------+-------------+---------------+
-| hangeul_jamo_py | 0.423 µs    | 2.37M ops/s   |
+| hangeul_jamo_py | 0.317 µs    | 3.15M ops/s   |
 +-----------------+-------------+---------------+
-| hangeul_jamo_rs | 0.265 µs    | 3.78M ops/s   |
+| hangeul_jamo_rs | 0.161 µs    | 6.21M ops/s   |
 +-----------------+-------------+---------------+
 
 ================================================================================
@@ -122,11 +122,11 @@ Libraries:
 +-----------------+-------------+---------------+
 | Library         | Time        | Ops/Sec       |
 +=================+=============+===============+
-| hangul-jamo     | 0.009085 ms | 110.07K ops/s |
+| hangul-jamo     | 0.007878 ms | 126.93K ops/s |
 +-----------------+-------------+---------------+
-| hangeul_jamo_py | 0.002147 ms | 465.75K ops/s |
+| hangeul_jamo_py | 0.001703 ms | 587.06K ops/s |
 +-----------------+-------------+---------------+
-| hangeul_jamo_rs | 0.307 µs    | 3.26M ops/s   |
+| hangeul_jamo_rs | 0.242 µs    | 4.13M ops/s   |
 +-----------------+-------------+---------------+
 
 ================================================================================
@@ -138,13 +138,13 @@ Libraries:
 +-----------------+----------+--------------+
 | Library         | Time     | Ops/Sec      |
 +=================+==========+==============+
-| jamo            | 0.116 µs | 8.63M ops/s  |
+| jamo            | 0.099 µs | 10.08M ops/s |
 +-----------------+----------+--------------+
-| hangul-jamo     | 0.146 µs | 6.84M ops/s  |
+| hangul-jamo     | 0.124 µs | 8.08M ops/s  |
 +-----------------+----------+--------------+
-| hangeul_jamo_py | 0.113 µs | 8.87M ops/s  |
+| hangeul_jamo_py | 0.100 µs | 10.01M ops/s |
 +-----------------+----------+--------------+
-| hangeul_jamo_rs | 0.075 µs | 13.37M ops/s |
+| hangeul_jamo_rs | 0.068 µs | 14.63M ops/s |
 +-----------------+----------+--------------+
 
 ================================================================================
@@ -153,11 +153,11 @@ Libraries:
 +-----------------+-------------+---------------+
 | Library         | Time        | Ops/Sec       |
 +=================+=============+===============+
-| hangul-jamo     | 0.012121 ms | 82.50K ops/s  |
+| hangul-jamo     | 0.010424 ms | 95.93K ops/s  |
 +-----------------+-------------+---------------+
-| hangeul_jamo_py | 0.003045 ms | 328.36K ops/s |
+| hangeul_jamo_py | 0.002412 ms | 414.68K ops/s |
 +-----------------+-------------+---------------+
-| hangeul_jamo_rs | 0.679 µs    | 1.47M ops/s   |
+| hangeul_jamo_rs | 0.473 µs    | 2.11M ops/s   |
 +-----------------+-------------+---------------+
 
 ================================================================================
@@ -169,13 +169,13 @@ Libraries:
 +-----------------+----------------------+
 | Library         | Throughput           |
 +=================+======================+
-| jamo            | 1,347,541 chars/sec  |
+| jamo            | 1,667,278 chars/sec  |
 +-----------------+----------------------+
-| hangul-jamo     | 1,143,653 chars/sec  |
+| hangul-jamo     | 2,140,968 chars/sec  |
 +-----------------+----------------------+
-| hangeul_jamo_py | 8,823,859 chars/sec  |
+| hangeul_jamo_py | 12,976,794 chars/sec |
 +-----------------+----------------------+
-| hangeul_jamo_rs | 74,467,372 chars/sec |
+| hangeul_jamo_rs | 70,512,886 chars/sec |
 +-----------------+----------------------+
 
 ================================================================================
@@ -187,21 +187,21 @@ Winner Analysis (by category):
 +---------------------------+-----------------+-------------+
 | Category                  | Winner          | Best Time   |
 +===========================+=================+=============+
-| Single Syllable Decompose | hangeul_jamo_rs | 0.270 µs    |
+| Single Syllable Decompose | hangeul_jamo_rs | 0.157 µs    |
 +---------------------------+-----------------+-------------+
-| Short Text Decompose      | hangeul_jamo_rs | 0.321 µs    |
+| Short Text Decompose      | hangeul_jamo_rs | 0.218 µs    |
 +---------------------------+-----------------+-------------+
-| Medium Text Decompose     | hangeul_jamo_rs | 0.962 µs    |
+| Medium Text Decompose     | hangeul_jamo_rs | 0.845 µs    |
 +---------------------------+-----------------+-------------+
-| Large Text Decompose      | hangeul_jamo_rs | 0.013183 ms |
+| Large Text Decompose      | hangeul_jamo_rs | 0.014418 ms |
 +---------------------------+-----------------+-------------+
-| Single Syllable Compose   | hangul-jamo     | 0.264 µs    |
+| Single Syllable Compose   | hangeul_jamo_rs | 0.161 µs    |
 +---------------------------+-----------------+-------------+
-| Short Text Compose        | hangeul_jamo_rs | 0.307 µs    |
+| Short Text Compose        | hangeul_jamo_rs | 0.242 µs    |
 +---------------------------+-----------------+-------------+
-| Validation Syllable       | hangeul_jamo_rs | 0.075 µs    |
+| Validation Syllable       | hangeul_jamo_rs | 0.068 µs    |
 +---------------------------+-----------------+-------------+
-| Roundtrip                 | hangeul_jamo_rs | 0.679 µs    |
+| Roundtrip                 | hangeul_jamo_rs | 0.473 µs    |
 +---------------------------+-----------------+-------------+
 
 ================================================================================
@@ -211,14 +211,12 @@ Winner Analysis (by category):
 +-----------------+--------+------------+
 | Library         |   Wins | Win Rate   |
 +=================+========+============+
-| hangeul_jamo_rs |      7 | 87.5%      |
-+-----------------+--------+------------+
-| hangul-jamo     |      1 | 12.5%      |
+| hangeul_jamo_rs |      8 | 100.0%     |
 +-----------------+--------+------------+
 
 ================================================================================
   🎉 OVERALL CHAMPION: HANGEUL_JAMO_RS
-  Wins: 7/8 categories (87.5%)
+  Wins: 8/8 categories (100.0%)
 ================================================================================
 
 ================================================================================
@@ -227,29 +225,27 @@ Winner Analysis (by category):
 +---------------------------+-------------+-----------------+-----------------+-------------------+-------------------+
 | Category                  | Slowest     | jamo            | hangul-jamo     | hangeul_jamo_py   | hangeul_jamo_rs   |
 +===========================+=============+=================+=================+===================+===================+
-| Single Syllable Decompose | jamo        | 1.00x (slowest) | 2.01x faster    | 3.65x faster      | 5.97x faster      |
+| Single Syllable Decompose | jamo        | 1.00x (slowest) | 2.15x faster    | 3.33x faster      | 7.91x faster      |
 +---------------------------+-------------+-----------------+-----------------+-------------------+-------------------+
-| Short Text Decompose      | jamo        | 1.00x (slowest) | 1.31x faster    | 4.72x faster      | 13.84x faster     |
+| Short Text Decompose      | jamo        | 1.00x (slowest) | 1.33x faster    | 4.58x faster      | 14.62x faster     |
 +---------------------------+-------------+-----------------+-----------------+-------------------+-------------------+
-| Medium Text Decompose     | jamo        | 1.00x (slowest) | 1.30x faster    | 5.94x faster      | 43.55x faster     |
+| Medium Text Decompose     | jamo        | 1.00x (slowest) | 1.16x faster    | 5.24x faster      | 31.05x faster     |
 +---------------------------+-------------+-----------------+-----------------+-------------------+-------------------+
-| Large Text Decompose      | hangul-jamo | 1.46x faster    | 1.00x (slowest) | 9.40x faster      | 80.35x faster     |
+| Large Text Decompose      | jamo        | 1.00x (slowest) | 1.12x faster    | 6.81x faster      | 36.92x faster     |
 +---------------------------+-------------+-----------------+-----------------+-------------------+-------------------+
-| Single Syllable Compose   | jamo        | 1.00x (slowest) | 33.68x faster   | 21.01x faster     | 33.55x faster     |
+| Single Syllable Compose   | jamo        | 1.00x (slowest) | 39.01x faster   | 26.69x faster     | 52.54x faster     |
 +---------------------------+-------------+-----------------+-----------------+-------------------+-------------------+
-| Short Text Compose        | hangul-jamo | N/A             | 1.00x (slowest) | 4.23x faster      | 29.59x faster     |
+| Short Text Compose        | hangul-jamo | N/A             | 1.00x (slowest) | 4.63x faster      | 32.52x faster     |
 +---------------------------+-------------+-----------------+-----------------+-------------------+-------------------+
-| Validation Syllable       | hangul-jamo | 1.26x faster    | 1.00x (slowest) | 1.30x faster      | 1.95x faster      |
+| Validation Syllable       | hangul-jamo | 1.25x faster    | 1.00x (slowest) | 1.24x faster      | 1.81x faster      |
 +---------------------------+-------------+-----------------+-----------------+-------------------+-------------------+
-| Roundtrip                 | hangul-jamo | N/A             | 1.00x (slowest) | 3.98x faster      | 17.84x faster     |
+| Roundtrip                 | hangul-jamo | N/A             | 1.00x (slowest) | 4.32x faster      | 22.03x faster     |
 +---------------------------+-------------+-----------------+-----------------+-------------------+-------------------+
 
 ================================================================================
   Benchmark completed! 🎊
 ================================================================================
 
-C:\Users\nsoop\Documents\project\python_project\align_project\jamo_project\hangul-benchmark\scripts\run_benchmark.py:22: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  print(f"**Last Updated:** {datetime.utcnow().strftime('%Y-%m-%d %H:%M:%S')} UTC")
 
 ```
 
